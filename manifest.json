@@ -1,0 +1,13 @@
+{
+  "domain": "solax_ws",
+  "name": "SolaX WebSocket",
+  "config_flow": true,
+  "documentation": "https://github.com/yourname/solax_ws",
+  "requirements": ["websockets>=12.0", "aiohttp>=3.9.0"],
+  "codeowners": ["@asaddon"],
+  "iot_class": "cloud_push",
+  "version": "2.1.0",
+  "icon": "https://brands.home-assistant.io/brands/_/solax/dark_icon.png",
+  "dependencies": [],
+  "loggers": ["solax_ws"]
+}
